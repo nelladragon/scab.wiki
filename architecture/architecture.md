@@ -1,7 +1,7 @@
 # Smart Contract Browser Architecture
 The top level architecture of the Smart Contract Browser is shown below.
 
-![Top Level Architecture](/docs/architecture/architecture-top-level.png)
+![Top Level Architecture](architecture-top-level.png)
 
 An author of a Smart Contract Application uses the authoring tool to create a smart contract, browser mark-up and script and pushes it to the blockchain. The author grants access to various users of the contract. A contract could be configured to allow anyone to access it.
 
